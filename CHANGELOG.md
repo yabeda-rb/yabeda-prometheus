@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 
 ## Unreleased
 
+## 0.10.0 - 2026-12-25
+
+### Added
+
+- Support for prometheus-client 5.x. [@nbeyer], [#38](https://github.com/yabeda-rb/yabeda-prometheus/pull/38)
+- Support for Ruby 4.0: `logger` is now declared as a dependency, as it is no longer a default gem. [@nbeyer], [#39](https://github.com/yabeda-rb/yabeda-prometheus/pull/39)
+- Ability to pass options to WEBrick via `webrick_options` in `start_metrics_server!`. [@AS-AlStar], [#33](https://github.com/yabeda-rb/yabeda-prometheus/pull/33)
+
 ## 0.9.1 - 2024-01-04
 
 ### Fixed
@@ -160,3 +168,5 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 [@ollym]: https://github.com/ollym "Oliver Morgan"
 [@etsenake]: https://github.com/etsenake "Josh Etsenake"
 [@aroop]: https://github.com/aroop "Ajay Guthikonda"
+[@nbeyer]: https://github.com/nbeyer "Nathan Beyer"
+[@AS-AlStar]: https://github.com/AS-AlStar "Aleksandr Starovojtov"
