@@ -35,7 +35,7 @@ jobs:
     env:
       PROMETHEUS_CLIENT_VERSION: '${{ matrix.prometheus_client }}'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: ${{ matrix.ruby }}
